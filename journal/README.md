@@ -5,6 +5,7 @@ One entry per flying session, newest at the bottom. The rule is **one change per
 | Date | Entry | Change | Outcome |
 |---|---|---|---|
 | 2026-12-17 | [First test flight on tune v1](2026-12-17-first-test-flight.md) | None (baseline) | Large overshoot on all axes |
+| 2026-12-17 | [FF slider 1.25 → 1.10](2026-12-17-ff-1.10.md) | Stick response (FF) 1.25 → 1.10 | Pending flight |
 
 ## Entry template
 
