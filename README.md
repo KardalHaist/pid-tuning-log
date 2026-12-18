@@ -19,7 +19,7 @@ Build documentation for the quad itself lives in the main build repo, [3.5-inch-
 | Frame | FlyFishRC Volador VX3.5 (160 mm wheelbase) |
 | Flight controller | SpeedyBee F405 Mini (STM32F405, 8 MB onboard blackbox flash) |
 | ESC | SpeedyBee BLS 35A Mini V2 4-in-1, layout J-H-40 |
-| ESC firmware | Bluejay 0.21.0, 48 kHz PWM |
+| ESC firmware | Bluejay 0.21.0, 24 kHz PWM |
 | Motors | T-Motor Pacer P1604 3800KV |
 | Props | HQProp T3.5x2.5x3 |
 | Battery | 4S LiPo |
